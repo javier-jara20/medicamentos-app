@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recordatorio de Medicamentos</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>💊 Recordatorio de Medicamentos</h1>
+        <button onclick="activarAudio()">
+              🔊 Activar Voz
+        </button>
+
+        <input type="text" id="nombre" placeholder="Nombre de la persona">
+
+        <input type="text" id="medicamento" placeholder="Nombre del medicamento">
+
+        <input type="time" id="hora">
+
+        <button onclick="guardarRecordatorio()">
+            Guardar Recordatorio
+        </button>
+        <button onclick="detenerAlarma()" class="detener">Detener parar</button>
+
+        <div id="lista"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
